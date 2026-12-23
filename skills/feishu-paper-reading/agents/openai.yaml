@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书论文精读"
+  short_description: "抓住论文核心主张，追踪源码并检验证据，整理成中文飞书笔记"
+  default_prompt: "用 $feishu-paper-reading 精读这篇论文，从官方源码追踪核心机制，结合实验给出独立判断，并整理成中文图文笔记。"
